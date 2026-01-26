@@ -1,4 +1,4 @@
-** Decision Log - In order of time
+## Decision Log - In order of time
 
 --------------------------------- V1 ---------------------------------
 
