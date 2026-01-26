@@ -1,5 +1,8 @@
 ** Decision Log - In order of time
---------------------------------- V1 ---------------------------------Create a monolithic architecture rather than microservice.
+
+--------------------------------- V1 ---------------------------------
+
+Create a monolithic architecture rather than microservice.
 Develop and account for features (tasks) for higher grade.
 Use postgreSQL.
 Use Firebase for hosting and backend.
