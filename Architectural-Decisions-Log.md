@@ -1,15 +1,23 @@
-## GitHub
-To get started, work together in a shared branch at the beginning of the project. Each developer should create their own branch when implementing new features. All changes must go through a pull request, and at least one person needs to approve it before merging into the main branch. All architectural decisions should be documented in the GitHub Wiki. Tasks can be created and assigned using GitHub Projects and Trello. 
+## Team & Workflow: 
+All code is to be maintained in a single repository, following the workflow outlined below:
+* Small, focused commits with clear commit messages.
+* All developers shall create their own branch when implementing new features.
+* All changes shall go through a pull request and one person needs to approve it.
+* All architectural decisions will be documented in the GitHub Wiki. 
+* Tasks will be created and assigned using GitHub Projects. 
 
 ## Application architecture 
 Version 1 with Java and Spring framework, using a Monolithic architecture. 
 
-## Frontend and backend
-Firebase for hosting and backend services. Thymeleaf to generate HTML content. The frontend will be organized in layers, separating presentation logic from other concerns.
+## Frontend
+Thymeleaf to generate HTML content. The frontend will be organized in layers, separating presentation logic from other concerns.
+
+## Backend
+Firebase for hosting and backend services. Spring Boot to implement business logic and expose REST APIs. Backend will interact with a PostgresSQL database and the architecture will be layered to separate data access, business logic, and presentation responsibilities.
 
 ## Layers 
 There are different layers within the monolithic architecture that will be logical separations within the same codebase, where we have:
-* Controller layer (REST controllers  
+* Controller layer (REST controllers)
 * Presentation layer, ( UI / frontend)
 * Service layer (business logic), 
 * DTO - Data access layer (persistence)
