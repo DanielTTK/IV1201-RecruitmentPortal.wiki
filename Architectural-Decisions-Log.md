@@ -16,3 +16,6 @@ There are different layers within the monolithic architecture that will be logic
 
 ## Database 
 Relational database using PostgreSQL
+
+## Documentation / Comments
+Using Javadoc standards for making easy and understandable code. 
