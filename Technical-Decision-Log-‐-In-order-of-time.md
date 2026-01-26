@@ -29,4 +29,6 @@ Develop a backlog
 
 Use Spring Boot and REST APIs
 
+The build tool to use is Maven
+
 --------------------------------- V2 ---------------------------------
