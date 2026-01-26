@@ -1,3 +1,5 @@
+This page includes logs of all decisons made by the team.
+
 ## Team & Workflow: 
 All code is to be maintained in a single repository, following the workflow outlined below:
 * Small, focused commits with clear commit messages.
