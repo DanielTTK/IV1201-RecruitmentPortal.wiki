@@ -3,11 +3,17 @@
 --------------------------------- V1 ---------------------------------
 
 Create a monolithic architecture rather than microservice.
+
 Develop and account for features (tasks) for higher grade.
+
 Use postgreSQL.
+
 Use Firebase for hosting and backend.
+
 Use Thymeleaf to generate HTML content.
+
 Create UML Diagram in draw.io for team direction.
+
 Setup the following git rules:
 {
 * Small, focused commits with clear commit messages.
@@ -18,6 +24,9 @@ Tasks will be created and assigned using GitHub Projects
 }
 
 Version 1 of the architecture shall use Java and Spring framework
+
 Develop a backlog
+
 Use Spring Boot and REST APIs
+
 --------------------------------- V2 ---------------------------------
