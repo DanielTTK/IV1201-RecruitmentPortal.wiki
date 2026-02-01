@@ -33,4 +33,6 @@ The build tool to use is Maven
 
 --------------------------------- V2 ---------------------------------
 
+- Do not create a new database and migrate data. Use existing one and handle inconsistencies on the fly.
+
 - Assume 1:1 between user and application, meaning that a user can have at most one non-closed application at a time. Just like _availability_ and _competence_profile_ in the legacy DB, it would let _application_status_ be tied to _person_id_ aswell. It's not really conceptually an attribute of a person though, but it avoids lots of migration headaches since the other option is creating a whole new _application_ table.
