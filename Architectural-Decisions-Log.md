@@ -1,5 +1,9 @@
 This page includes logs of all decisons made by the team.
 
+## Decisions
+* All architectual decision are to be made in meetings with atleast 3 people involved. Meetings can be digital and via text if necessary.
+* Architectual decisons adhere to unanimous agreeance of involved parties. Any developer can dispute any decision at any later time.
+
 ## Team & Workflow: 
 All code is to be maintained in a single repository, following the workflow outlined below:
 * Small, focused commits with clear commit messages.
