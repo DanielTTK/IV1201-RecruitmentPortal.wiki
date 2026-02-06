@@ -40,3 +40,6 @@ Using Javadoc standards for making easy and understandable code.
 
 ## CSS styling
 Fill out 
+
+## Recruiters and applicants' view in the web page 
+Two separate login pages. One for recruiters and one for applicants. The standard pages are for the applicants, and then there will be a button for recruiters to go to a separate login page. Separate recruiters from applicants
