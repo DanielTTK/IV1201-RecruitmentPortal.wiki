@@ -31,6 +31,8 @@ Use Spring Boot and REST APIs
 
 The build tool to use is Maven
 
+All core functionality of the application is to be unit tested.
+
 --------------------------------- V2 ---------------------------------
 
 - Do not create a new database and migrate data. Use existing one and handle inconsistencies on the fly.
