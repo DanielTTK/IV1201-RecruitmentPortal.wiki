@@ -37,3 +37,6 @@ All core functionality of the application is to be unit tested.
 
 ## Documentation / Comments
 Using Javadoc standards for making easy and understandable code. 
+
+## CSS styling
+Fill out 
