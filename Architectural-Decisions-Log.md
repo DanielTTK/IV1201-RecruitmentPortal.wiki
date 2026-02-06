@@ -28,5 +28,8 @@ There are different layers within the monolithic architecture that will be logic
 Relational database using PostgreSQL
 The application uses an existing relational database whose structure is defined and created by running a SQL script defining the pre-made database. The application is configured to connect to this database at runtime and does not manage database creation itself.
 
+## Testing
+All core functionality of the application is to be unit tested.
+
 ## Documentation / Comments
 Using Javadoc standards for making easy and understandable code. 
