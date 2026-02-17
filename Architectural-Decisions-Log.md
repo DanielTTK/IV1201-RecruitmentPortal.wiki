@@ -33,7 +33,11 @@ Relational database using PostgreSQL
 The application uses an existing relational database whose structure is defined and created by running a SQL script defining the pre-made database. The application is configured to connect to this database at runtime and does not manage database creation itself.
 
 ## Testing
-All core functionality of the application is to be unit tested.
+All public and private functions, excluding simple getters/setters with no real constraints, are to be tested both in front- and backend.
+Acceptance testing is to be implemented.
+To simulate tests, MockMvc and in-memory Database (H2) is to be used.
+All edge cases and constraints are to be tested in aforementioned areas. 
+Traversal of data per-layer is to be tested. Main examples are HTTP POSTs of applications and user profiles.
 
 ## Documentation / Comments
 Using Javadoc standards for making easy and understandable code. 
