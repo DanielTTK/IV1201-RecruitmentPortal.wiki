@@ -12,6 +12,10 @@ All code is to be maintained in a single repository, following the workflow outl
 * All architectural decisions will be documented in the GitHub Wiki. 
 * Tasks will be created and assigned using GitHub Projects. 
 
+We're to have a dedicated tester that correction checks the code and creates extensive tests.
+All developers are allowed to work and help in eachothers fields, but have responsibilities over their respective areas.
+
+
 ## Application architecture 
 Version 1 with Java and Spring framework, using a Monolithic architecture. 
 
@@ -34,6 +38,7 @@ The application uses an existing relational database whose structure is defined 
 
 ## Testing
 * All public and private functions, excluding simple getters/setters with no real constraints, are to be tested both in front- and backend.
+* We are to have a dedicated tester, but each developer creates an issue when finished with functionality. This issue mentions all files that need to be tested.
 * Acceptance testing is to be implemented.
 * To simulate tests, MockMvc and in-memory Database (H2) is to be used.
 * All edge cases and constraints are to be tested in aforementioned areas. 
