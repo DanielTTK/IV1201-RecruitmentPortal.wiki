@@ -39,7 +39,7 @@ The application uses an existing relational database whose structure is defined 
 ## Testing
 * All public and private functions, excluding simple getters/setters with no real constraints, are to be tested both in front- and backend.
 * We are to have a dedicated tester, but each developer creates an issue when finished with functionality. This issue mentions all files that need to be tested.
-* Acceptance testing is to be implemented.
+* Acceptance testing is to be implemented with Selenium. Edge, Chrome, Firefox and Safari is to be tested using switch cases and Selenium.
 * To simulate tests, MockMvc and in-memory Database (H2) is to be used.
 * All edge cases and constraints are to be tested in aforementioned areas. 
 * Traversal of data per-layer is to be tested. Main examples are HTTP POSTs of applications and user profiles.
