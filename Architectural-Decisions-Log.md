@@ -109,12 +109,12 @@ Using Javadoc standards for making easy and understandable code.
        gap: 10px;
     }
 
-   radio-option label {
+    radio-option label {
        max-width: none;
        margin: 0;
-     }
+    }
 
-   radio-option input[type="radio"] {
+    radio-option input[type="radio"] {
        margin: 0;
     }
 
