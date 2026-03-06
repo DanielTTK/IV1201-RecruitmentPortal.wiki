@@ -101,12 +101,14 @@ Using Javadoc standards for making easy and understandable code.
        gap: 60px;
        margin-bottom: 15px;
    }
-    radio-option {
+
+     radio-option {
        display: flex;
        flex-direction: column;
        align-items: center;
        gap: 10px;
    }
+
    radio-option label {
        max-width: none;
        margin: 0;
