@@ -84,6 +84,10 @@ Using Javadoc standards for making easy and understandable code.
     border-radius: 4px;
     font-size: 14px;
 
+### paragraphs "p"
+    margin: 5px;
+
+
 ### input type radio:
     width: auto;
     padding: 0;
@@ -91,7 +95,31 @@ Using Javadoc standards for making easy and understandable code.
     cursor: pointer;
     width: 20px;
     height: 20px;
+{
 
+.radio-group {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 15px;
+}
+
+.radio-option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.radio-option label {
+    max-width: none;
+    margin: 0;
+}
+
+.radio-option input[type="radio"] {
+    margin: 0;
+}
+}
 
 
 ## Recruiters and applicants' view in the web page 
