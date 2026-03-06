@@ -61,13 +61,13 @@ Using Javadoc standards for making easy and understandable code.
     flex-direction: column;
     min-height: 100vh;
 
-### h1:
+### H1:
     color: #333;
 
-### div:
+### Divs:
     margin-bottom: 15px;
 
-### label:
+### Labels:
     display: block;
     margin-bottom: 5px;
     font-weight: bold;
@@ -77,7 +77,7 @@ Using Javadoc standards for making easy and understandable code.
     margin-left: auto;
     margin-right: auto;
 
-### input:
+### Inputs:
     padding: 10px;
     width: 300px;
     border: 1px solid #ccc;
@@ -90,10 +90,10 @@ Using Javadoc standards for making easy and understandable code.
         box-shadow: 0 0 5px #4a5ba8;
     }
 
-### paragraphs "p":
+### Paragraphs "p":
     margin: 5px;
 
-### input type radio:
+### Input type radio:
     width: auto;
     padding: 0;
     border: none;
@@ -124,7 +124,7 @@ Using Javadoc standards for making easy and understandable code.
        margin: 0;
     }
 
-### textarea:
+### Textareas:
     padding: 10px;
     width: 300px;
     border: 1px solid #ccc;
