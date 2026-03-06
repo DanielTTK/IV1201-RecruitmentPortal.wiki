@@ -84,9 +84,8 @@ Using Javadoc standards for making easy and understandable code.
     border-radius: 4px;
     font-size: 14px;
 
-### paragraphs "p"
+### paragraphs "p":
     margin: 5px;
-
 
 ### input type radio:
     width: auto;
@@ -118,7 +117,6 @@ Using Javadoc standards for making easy and understandable code.
 
 .radio-option input[type="radio"] {
     margin: 0;
-}
 }
 
 
