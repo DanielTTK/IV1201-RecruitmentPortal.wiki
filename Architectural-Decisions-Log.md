@@ -83,6 +83,10 @@ Using Javadoc standards for making easy and understandable code.
     border: 1px solid #ccc;
     border-radius: 4px;
     font-size: 14px;
+    ### input when clicked: 
+        outline: none;
+        border-color: #4a5ba8;
+        box-shadow: 0 0 5px #4a5ba8;
 
 ### paragraphs "p":
     margin: 5px;
@@ -117,6 +121,17 @@ Using Javadoc standards for making easy and understandable code.
     radio-option input[type="radio"] {
        margin: 0;
     }
+
+### textarea:
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    resize: vertical;
+    min-height: 100px;
+
+###
 
 ## Recruiters and applicants' view in the web page 
 Two separate login pages. One for recruiters and one for applicants. The standard pages are for the applicants, and then there will be a button for recruiters to go to a separate login page. Separate recruiters from applicants
