@@ -132,8 +132,50 @@ Using Javadoc standards for making easy and understandable code.
     font-size: 14px;
     resize: vertical;
     min-height: 100px;
+    
+    textarea:focus {
+        outline: none;
+        border-color: #4a5ba8;
+        box-shadow: 0 0 5px #4a5ba8;
+    }
 
-###
+### Buttons:
+    padding: 10px 20px;
+    background-color: #5c68a1;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+
+    button:hover {
+        background-color: #4a5ba8;
+    }
+
+### Rows:
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px; 
+ 
+    row label {
+        margin: 0 5px;
+    }
+
+### Header:
+    background-color: #acb4d9;
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: 0;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+
 
 ## Recruiters and applicants' view in the web page 
 Two separate login pages. One for recruiters and one for applicants. The standard pages are for the applicants, and then there will be a button for recruiters to go to a separate login page. Separate recruiters from applicants
