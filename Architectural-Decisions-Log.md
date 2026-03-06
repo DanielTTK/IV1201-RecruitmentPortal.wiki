@@ -84,10 +84,11 @@ Using Javadoc standards for making easy and understandable code.
     border-radius: 4px;
     font-size: 14px;
 
-**    input when clicked: **
+    input:focus{
         outline: none;
         border-color: #4a5ba8;
         box-shadow: 0 0 5px #4a5ba8;
+    }
 
 ### paragraphs "p":
     margin: 5px;
