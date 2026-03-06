@@ -100,9 +100,9 @@ Using Javadoc standards for making easy and understandable code.
        justify-content: center;
        gap: 60px;
        margin-bottom: 15px;
-   }
+    }
 
-     radio-option {
+    radio-option {
        display: flex;
        flex-direction: column;
        align-items: center;
