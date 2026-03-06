@@ -83,7 +83,8 @@ Using Javadoc standards for making easy and understandable code.
     border: 1px solid #ccc;
     border-radius: 4px;
     font-size: 14px;
-    ### input when clicked: 
+
+**    input when clicked: **
         outline: none;
         border-color: #4a5ba8;
         box-shadow: 0 0 5px #4a5ba8;
