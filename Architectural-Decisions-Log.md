@@ -47,8 +47,52 @@ The application uses an existing relational database whose structure is defined 
 ## Documentation / Comments
 Using Javadoc standards for making easy and understandable code. 
 
-## CSS styling
-Fill out 
+## CSS styling for the whole application
+
+### Body:
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    padding-top: 65px;
+    padding-bottom: 0px;
+    background-color: #f3f3f2;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+### h1:
+    color: #333;
+
+### div:
+    margin-bottom: 15px;
+
+### label:
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    text-align: middle;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+
+### input:
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+
+### input type radio:
+    width: auto;
+    padding: 0;
+    border: none;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+
+
 
 ## Recruiters and applicants' view in the web page 
 Two separate login pages. One for recruiters and one for applicants. The standard pages are for the applicants, and then there will be a button for recruiters to go to a separate login page. Separate recruiters from applicants
