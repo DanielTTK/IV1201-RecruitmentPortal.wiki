@@ -1,4 +1,4 @@
-This page includes logs of all decisons made by the team.
+``This page includes logs of all decisons made by the team.
 
 ## Decisions
 * All architectual decision are to be made in meetings with atleast 3 people involved. Meetings can be digital and via text if necessary.
@@ -95,28 +95,28 @@ Using Javadoc standards for making easy and understandable code.
     width: 20px;
     height: 20px;
 
-.radio-group {
-    display: flex;
-    justify-content: center;
-    gap: 60px;
-    margin-bottom: 15px;
-}
+``.radio-group {``
+    ``display: flex;``
+    ``justify-content: center;``
+    ``gap: 60px;``
+    ``margin-bottom: 15px;``
+``}``
 
-.radio-option {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
-}
+``.radio-option {``
+    ``display: flex;``
+    ``flex-direction: column;``
+    ``align-items: center;``
+    ``gap: 10px;``
+``}``
 
-.radio-option label {
-    max-width: none;
-    margin: 0;
-}
+``.radio-option label {``
+    ``max-width: none;``
+    ``margin: 0;``
+``}``
 
-.radio-option input[type="radio"] {
-    margin: 0;
-}
+``.radio-option input[type="radio"] {``
+    ``margin: 0;``
+``}``
 
 
 ## Recruiters and applicants' view in the web page 
