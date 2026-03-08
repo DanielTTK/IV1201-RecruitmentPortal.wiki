@@ -26,7 +26,7 @@ The test verifies that:
 
 ## Verification log
 
-### Major PR 1 - Authentication, authorization, and initial applicant flow
+### PR 1 - Authentication, authorization, and initial applicant flow
 **Relevant commits**
 - `552601b` Authentication, Authorization, ApplicationService, adding some code lines for the thymeleaf templates
 - `414832b` Made changes to security config so exceptions could be handled properly, and login flow
@@ -55,7 +55,7 @@ The test verifies that:
 
 ---
 
-### Major PR 2 — Apply flow and review flow
+### PR 2 — Apply flow and review flow
 **Relevant commits**
 - `5211260` Updated the securityConfig, updated logic for DTO, implemented competenceReview
 - `0003774` Modified securityconfig, updated the competenceProfile controller to include preview of the application, added logic to DTO
@@ -82,7 +82,7 @@ The test verifies that:
 
 ---
 
-### Major PR 3 — Validation and user page improvements
+### PR 3 — Validation and user page improvements
 **Relevant commits**
 - `513d35f` Improved client-side validation, UserPageController + various bug fixes
 - `3177b3d` Merge pull request for improved client-side validation / user page fixes
@@ -110,7 +110,7 @@ The test verifies that:
 
 ---
 
-### Major PR 4 — Status cleanup, integration validation, logging, documentation cleanup
+### PR 4 — Status cleanup, integration validation, logging, documentation cleanup
 **Relevant commits**
 - `3edfa57` Updated application statuses
 - `9504e16` Add integration layer validation (29) + event logging (9)
@@ -138,7 +138,7 @@ The test verifies that:
 
 ---
 
-### Major PR 5 — Recruiter application overview work
+### PR 5 — Recruiter application overview work
 **Relevant commits**
 - `d8fc870` Start of showing all applications
 - `c15f437` Deleted query and added transactional method to retrieve all applications
@@ -166,7 +166,7 @@ The test verifies that:
 
 ---
 
-### Major PR 6 — Login-related tests and login stability fixes
+### PR 6 — Login-related tests and login stability fixes
 **Relevant commits**
 - `7566499` Added and finalized LoginForm tests and Login flow tests
 - `c82d483` Merge pull request from LoginFrontendAndBackendTestsSpringBootTestFix
