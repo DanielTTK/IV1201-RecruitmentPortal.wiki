@@ -49,6 +49,21 @@ Using Javadoc standards for making easy and understandable code.
 
 ## CSS styling for the whole application
 
+### Color scheme 
+    Background: #f3f3f2
+    Header: #acb4d9
+    Footer: #4a5ba8
+    Buttons: #5c68a1
+    Buttons hover: #4a5ba8
+    Text color: #0000000
+    Admin pages: ##2a3a5d
+    Admin buttons: #0f4c75
+    Admin buttons hover: #0c3b5a
+    Admin text color: #ffffff
+    
+### Fonts
+    Arial, sans-serif
+
 ### Body:
     font-family: Arial, sans-serif;
     margin: 0;
