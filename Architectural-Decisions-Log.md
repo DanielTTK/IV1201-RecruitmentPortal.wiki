@@ -49,7 +49,7 @@ Using Javadoc standards for making easy and understandable code.
 
 ## CSS styling for the whole application
 
-### Color scheme 
+### Color scheme:
     Background: #f3f3f2
     Header: #acb4d9
     Footer: #4a5ba8
@@ -61,8 +61,11 @@ Using Javadoc standards for making easy and understandable code.
     Admin buttons hover: #0c3b5a
     Admin text color: #ffffff
     
-### Fonts
+### Fonts:
     Arial, sans-serif
+
+### Header and footer:
+    Fixed so that the header is always placed at the top of the page and the footer is always placed at the bottom of the page. Extra padding is used to ensure that the context and the header/footer do not overlap. 
 
 ### Body:
     font-family: Arial, sans-serif;
