@@ -65,7 +65,8 @@ Using Javadoc standards for making easy and understandable code.
     Arial, sans-serif
 
 ### Header and footer:
-    Fixed so that the header is always placed at the top of the page and the footer is always placed at the bottom of the page. Extra padding is used to ensure that the context and the header/footer do not overlap. 
+    Fixed so that the header is always placed at the top of the page and the footer is always placed at the 
+    bottom of the page. Extra padding is used to ensure that the context and the header/footer do not overlap. 
 
 ### Body:
     font-family: Arial, sans-serif;
