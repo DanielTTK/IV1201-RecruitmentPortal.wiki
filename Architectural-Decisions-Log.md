@@ -77,7 +77,7 @@ Using Javadoc standards for making easy and understandable code.
     min-height: 100vh;
 
 ### H1:
-    color: #333;
+    color: #333333;
 
 ### Divs:
     margin-bottom: 15px;
