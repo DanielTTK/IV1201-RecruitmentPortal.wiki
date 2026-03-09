@@ -1,4 +1,4 @@
-``This page includes logs of all decisons made by the team.
+This page includes logs of all decisons made by the team.
 
 ## Decisions
 * All architectual decision are to be made in meetings with atleast 3 people involved. Meetings can be digital and via text if necessary.
