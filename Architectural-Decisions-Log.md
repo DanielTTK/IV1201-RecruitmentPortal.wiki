@@ -47,6 +47,18 @@ The application uses an existing relational database whose structure is defined 
 ## Documentation / Comments
 Using Javadoc standards for making easy and understandable code. 
 
+## Browser verification
+For each major PR merged to main, a short manual test in the required browsers is performed.
+
+The test verifies that:
+
+- Pages render correctly
+- Links and navigation work
+- Forms can be filled in and submitted
+- Validation messages appear
+- Authenticated flows work
+- No browser-specific layout or interaction issues block normal use
+
 ## CSS styling for the whole application
 
 ### Color scheme:
